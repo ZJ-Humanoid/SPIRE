@@ -4,7 +4,8 @@
 
 [链接] (https://mp.weixin.qq.com/s/ru4w-VlFafrbB3OZb9HWcg?scene=1&click_id=7)
 
-<img width="960" height="540" alt="img_v3_02185_0af78848-8cd3-46f4-ab02-646663cb3c0g" src="https://github.com/user-attachments/assets/eeb83ece-cbb1-4035-9946-bc6fc1eaadc7" />
+<img width="1080" height="548" alt="640" src="https://github.com/user-attachments/assets/10e21f31-36cb-46ca-bde1-d3e56901c9ac" />
+
 
 ## 相关paper 链接：
 [NaviDataset]： (https://zj-humanoid.github.io/NaviGS/)
